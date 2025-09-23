@@ -1,8 +1,8 @@
-Starting from [v1.6.0](https://github.com/benjamin-dcs/gauge-card-pro/releases/tag/v1.6.0) Gauge Card Pro support two different calculation methods for (gradient) segments. The difference is made by either configuring segments using `pos:` or `from:`. The change is implemented for the `from`-segments. `pos`-segments work as the card always has. Severity gauges (main gauge without needle or inner gauge with `mode: severity`) ar also affected by this change.
+Starting from [v1.6.0](https://github.com/benjamin-dcs/gauge-card-pro/releases/tag/v1.6.0) Gauge Card Pro supports two different calculation methods for (gradient) segments. The difference is made by either configuring segments using `pos:` or `from:`. The change is implemented for the `from`-segments. `pos`-segments work as the card always has. Severity gauges (main gauge without needle or inner gauge with `mode: severity`) are also affected by this change.
 
 For `from`-segments, the colour that you configure is rendered/calculated at the **midpoint** with the next segment (or `max`).
 
-The images below are create using this configuration: 
+The images below are created using this configuration: 
 
 **pos - segments**
 
